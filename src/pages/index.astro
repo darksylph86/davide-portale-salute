@@ -12,8 +12,6 @@ const SITE_DESCRIPTION =
 const posts = (await getCollection('blog'))
 	.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
 	.slice(0, 3);
-
-const web3FormsKey = import.meta.env.PUBLIC_WEB3FORMS_KEY || '';
 ---
 
 <!doctype html>
@@ -493,8 +491,8 @@ const web3FormsKey = import.meta.env.PUBLIC_WEB3FORMS_KEY || '';
 				</div>
 
 				<div class="waitlist-box">
-					<form id="waitlist-form" data-key={web3FormsKey}>
-						<input type="text" name="botcheck" style="display:none" tabindex="-1" autocomplete="off" />
+					<form id="waitlist-form">
+						<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
 						<div class="form-grid">
 							<div class="form-group">
 								<label for="nome">Nome e Cognome *</label>
@@ -558,50 +556,36 @@ const web3FormsKey = import.meta.env.PUBLIC_WEB3FORMS_KEY || '';
 				form.addEventListener('submit', async (e) => {
 					e.preventDefault();
 					const fd = new FormData(form);
-					if (fd.get('botcheck')) return;
+					if (fd.get('_honey')) return;
 
 					const nome = String(fd.get('nome') || '');
 					const email = String(fd.get('email') || '');
 					const telefono = String(fd.get('telefono') || 'Non indicato');
 					const percorso = String(fd.get('percorso') || '');
 					const obiettivo = String(fd.get('obiettivo') || '');
-					const key = form.dataset.key || '';
-
-					if (!key) {
-						const subject = encodeURIComponent(`Lista d'Attesa — ${percorso} (${nome})`);
-						const body = encodeURIComponent(
-							`Nome: ${nome}\nEmail: ${email}\nTelefono: ${telefono}\nPercorso: ${percorso}\n\nObiettivo:\n${obiettivo}`
-						);
-						window.location.href = `mailto:info@davideferraro.com?subject=${subject}&body=${body}`;
-						feedback.className = 'form-feedback ok';
-						feedback.textContent =
-							'Si sta aprendo il tuo client email precompilato verso info@davideferraro.com per completare l’iscrizione.';
-						return;
-					}
 
 					submitBtn.disabled = true;
 					submitBtn.textContent = 'Invio in corso...';
 					feedback.className = 'form-feedback';
 
 					try {
-						const res = await fetch('https://api.web3forms.com/submit', {
+						const res = await fetch('https://formsubmit.co/ajax/info@davideferraro.com', {
 							method: 'POST',
 							headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
 							body: JSON.stringify({
-								access_key: key,
-								subject: `Nuova iscrizione Lista d'Attesa — ${nome} (${percorso})`,
-								from_name: "davideferraro.com — Lista d'Attesa",
-								replyto: email,
-								nome,
-								email,
-								telefono,
-								percorso,
-								obiettivo,
-								botcheck: '',
+								Nome: nome,
+								Email: email,
+								Telefono: telefono,
+								Percorso: percorso,
+								Obiettivo: obiettivo,
+								_replyto: email,
+								_subject: `Nuova iscrizione Lista d'Attesa — ${nome} (${percorso})`,
+								_template: 'table',
+								_captcha: 'false',
 							}),
 						});
 						const data = await res.json();
-						if (res.ok && data.success) {
+						if (res.ok && (data.success === 'true' || data.success === true)) {
 							feedback.className = 'form-feedback ok';
 							feedback.textContent = `Grazie ${nome}! Iscrizione registrata: verrai ricontattato via email alla prossima apertura posti.`;
 							form.reset();
