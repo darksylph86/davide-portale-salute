@@ -3,24 +3,51 @@ const today = new Date();
 ---
 
 <footer>
-	&copy; {today.getFullYear()} Dott.Davide Ferraro. Tutti i diritti riservati.
-	<div class="social-links">
-		<a href="https://www.youtube.com/@davideferraro" target="_blank" class="social-link">
-			<span class="sr-only">Seguimi su YouTube</span>
-			<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
-			  <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
-			</svg>
-		  </a>
-			
-
+	<div class="footer-inner">
+		<p class="disclaimer">
+			<strong>Disclaimer Informativo e Deontologico:</strong> I contenuti divulgativi, gli articoli e i percorsi di coaching sportivo, educazione alimentare e orientamento nutraceutico presenti su questo sito hanno finalità esclusivamente informative, educative e di ottimizzazione dello stile di vita. Non costituiscono prestazione medica, diagnosi, visita sanitaria né prescrizione di diete terapeutiche per patologie. In presenza di patologie o condizioni cliniche rivolgersi sempre al proprio medico curante. Dr. Davide Ferraro — Farmacista iscritto all&apos;Ordine dei Farmacisti di Roma (n. 17720), Dottore Magistrale in Scienze della Nutrizione Umana, Personal Trainer 3° Livello ASI.
+		</p>
+		<p class="copyright">
+			&copy; {today.getFullYear()} Dr. Davide Ferraro — Roma (RM) |
+			<a href="mailto:info@davideferraro.com">info@davideferraro.com</a> |
+			<a href="/privacy/">Privacy Policy</a>
+		</p>
+		<div class="social-links">
+			<a href="https://www.youtube.com/@davideferraro" target="_blank" rel="noopener noreferrer" class="social-link">
+				<span class="sr-only">Seguimi su YouTube</span>
+				<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+				  <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+				</svg>
+			</a>
+		</div>
 	</div>
 </footer>
 <style>
 	footer {
-		padding: 2em 1em 6em 1em;
+		padding: 2.5em 1.25em 4em 1.25em;
 		background: linear-gradient(var(--gray-gradient)) no-repeat;
 		color: rgb(var(--gray));
 		text-align: center;
+		border-top: 1px solid #e2e8f0;
+		margin-top: 3rem;
+	}
+	.footer-inner {
+		max-width: 920px;
+		margin: 0 auto;
+	}
+	.disclaimer {
+		font-size: 0.82rem;
+		line-height: 1.55;
+		color: #64748b;
+		margin-bottom: 1.25rem;
+	}
+	.copyright {
+		font-size: 0.9rem;
+		color: #334155;
+	}
+	.copyright a {
+		color: #0d7a6b;
+		text-decoration: underline;
 	}
 	.social-links {
 		display: flex;
@@ -33,6 +60,6 @@ const today = new Date();
 		color: rgb(var(--gray));
 	}
 	.social-links a:hover {
-		color: rgb(var(--gray-dark));
+		color: #e74c3c;
 	}
 </style>

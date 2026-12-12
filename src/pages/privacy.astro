@@ -1,0 +1,86 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<!doctype html>
+<html lang="it">
+	<head>
+		<BaseHead
+			title="Privacy Policy | Dr. Davide Ferraro"
+			description="Informativa sulla Privacy e Trattamento dei Dati Personali ai sensi del GDPR"
+		/>
+		<style>
+			main {
+				max-width: 800px;
+				margin: 0 auto;
+				padding: 3rem 1.25rem;
+				color: #1e293b;
+			}
+			h1 {
+				color: #0f2438;
+				margin-bottom: 0.5rem;
+			}
+			h2 {
+				color: #0d7a6b;
+				margin-top: 2rem;
+				margin-bottom: 0.75rem;
+				font-size: 1.35rem;
+			}
+			p,
+			li {
+				line-height: 1.65;
+				color: #334155;
+			}
+		</style>
+	</head>
+	<body>
+		<Header />
+		<main>
+			<h1>Informativa sulla Privacy</h1>
+			<p><em>Ultimo aggiornamento: Dicembre 2026</em></p>
+
+			<h2>1. Titolare del Trattamento</h2>
+			<p>
+				Il Titolare del trattamento dei dati personali è il Dr. Davide Ferraro, Roma (RM). Email di contatto:{' '}
+				<a href="mailto:info@davideferraro.com" style="color: #0d7a6b; text-decoration: underline;">
+					info@davideferraro.com
+				</a>.
+			</p>
+
+			<h2>2. Tipologia di Dati Trattati</h2>
+			<ul>
+				<li><strong>Dati di contatto:</strong> Nome, Cognome, Email, Telefono (opzionale) e messaggio inviato volontariamente tramite il modulo di lista d&apos;attesa.</li>
+				<li><strong>Dati tecnici di navigazione:</strong> Informazioni tecniche anonime strettamente necessarie al funzionamento del sito.</li>
+			</ul>
+			<p>
+				Questo sito non raccoglie né tratta dati particolari relativi alla salute. Si invita l&apos;utente a non inserire dati sanitari o referti medici nei moduli di contatto.
+			</p>
+
+			<h2>3. Finalità e Base Giuridica</h2>
+			<ul>
+				<li>Gestione dell&apos;iscrizione alla lista d&apos;attesa e risposta a richieste informative (Base giuridica: consenso dell&apos;interessato, art. 6 par. 1 lett. a GDPR).</li>
+				<li>Sicurezza tecnica e prevenzione spam/abusi (Base giuridica: legittimo interesse, art. 6 par. 1 lett. f GDPR).</li>
+			</ul>
+
+			<h2>4. Conservazione dei Dati</h2>
+			<p>
+				I dati raccolti tramite la lista d&apos;attesa sono conservati per il tempo necessario a gestire la richiesta o fino a revoca del consenso, e comunque non oltre 24 mesi dall&apos;ultimo contatto.
+			</p>
+
+			<h2>5. Diritti dell&apos;Interessato</h2>
+			<p>
+				Ai sensi degli artt. 15-22 del GDPR puoi richiedere in qualsiasi momento accesso, rettifica, cancellazione, limitazione, opposizione o portabilità dei tuoi dati scrivendo a{' '}
+				<a href="mailto:info@davideferraro.com" style="color: #0d7a6b; text-decoration: underline;">
+					info@davideferraro.com
+				</a>.
+			</p>
+
+			<p style="margin-top: 2.5rem;">
+				<a href="/" style="color: #0d7a6b; font-weight: 700; text-decoration: underline;">← Torna alla Home</a>
+			</p>
+		</main>
+		<Footer />
+	</body>
+</html>

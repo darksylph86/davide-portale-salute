@@ -4,35 +4,33 @@ import Layout from '../layouts/BlogPost.astro';
 
 <Layout
 	title="Chi Sono"
-	description="Biografia e percorso formativo del Dr. Davide Ferraro"
-	pubDate={new Date('August 06 2025')}
+	description="Biografia, formazione e percorso professionale del Dr. Davide Ferraro"
+	pubDate={new Date('December 12 2026')}
+	isArticle={false}
 >
 	<style>
-		/* NASCONDE LA DATA (Solo in questa pagina) */
 		:global(.date) {
 			display: none !important;
 		}
-
 		.profile-container {
 			display: flex;
 			justify-content: center;
 			margin-bottom: 2.5rem;
 			margin-top: 1rem;
 		}
-
-		/* CSS per un RITRATTO VERTICALE perfetto */
 		.profile-img {
-			width: 280px;      /* Larghezza controllata */
-			height: 380px;     /* Altezza maggiore per dare lo slancio verticale */
-			object-fit: cover; /* Riempie il box senza deformare la foto */
-			object-position: top center; /* FONDAMENTALE: Inquadra la parte alta (testa) evitando di tagliare la fronte */
-			border-radius: 16px; /* Angoli stondati moderni */
-			box-shadow: 0 10px 30px rgba(0,0,0,0.15); /* Ombra morbida per profondità */
+			width: 240px;
+			height: 240px;
+			object-fit: cover;
+			object-position: top center;
+			border-radius: 50%;
+			border: 4px solid #0d7a6b;
+			box-shadow: 0 10px 30px rgba(15, 36, 56, 0.16);
 		}
 	</style>
 
 	<div class="profile-container">
-		<img src="/blog-placeholder-about.jpg" alt="Dr. Davide Ferraro" class="profile-img" />
+		<img src="/davide-ferraro.png" alt="Dr. Davide Ferraro" class="profile-img" />
 	</div>
 
 	<p>
@@ -40,29 +38,29 @@ import Layout from '../layouts/BlogPost.astro';
 	</p>
 
 	<p>
-		La mia passione è la biochimica applicata al corpo umano. Non mi accontento delle risposte superficiali o delle "mode" del momento: cerco sempre di capire il <em>perché</em> fisiologico dietro ogni meccanismo legato alla nutrizione e all'allenamento.
+		La mia passione è la biochimica applicata al corpo umano, all&apos;allenamento e alla composizione corporea. Non mi accontento delle mode del momento: cerco sempre di tradurre la letteratura scientifica in strategie pratiche, sostenibili e misurabili nella vita reale.
 	</p>
 
 	<h3>Formazione e Competenze</h3>
 	<p>
-		Il mio percorso accademico e professionale è multidisciplinare, per avere una visione a 360 gradi della salute:
+		Il mio percorso accademico e professionale è multidisciplinare:
 	</p>
 	<ul>
-		<li><strong>Farmacista:</strong> La mia prima laurea e la mia professione quotidiana. Mi ha dato le basi rigorose sulla chimica e sulla farmacologia.</li>
-		<li><strong>Dottore in Nutrizione Umana:</strong> Ho conseguito la Laurea Magistrale e un Master in Nutrizione Umana per approfondire l'impatto del cibo sul nostro organismo.</li>
-		<li><strong>Esperto in Nutrizione Sportiva (SANIS):</strong> Diplomato alla scuola SANIS, il riferimento in Italia per la nutrizione applicata allo sport.</li>
-		<li><strong>Personal Trainer certificato INVICTUS:</strong> Perché la teoria nutrizionale deve sempre accompagnarsi alla pratica motoria.</li>
+		<li><strong>Farmacista Senior (Ordine dei Farmacisti di Roma, n. 17720):</strong> Laurea Magistrale in Farmacia (105/110) e oltre 15 anni di esperienza sul campo tra farmacologia, nutraceutica e gestione.</li>
+		<li><strong>Laurea Magistrale in Scienze della Nutrizione Umana (103/110):</strong> Università San Raffaele Roma.</li>
+		<li><strong>Master Universitario di II Livello in Dietologia e Nutrizione:</strong> Humanitas University.</li>
+		<li><strong>Esperto in Nutrizione Sportiva (SANIS):</strong> Diploma presso la Scuola di Nutrizione ed Integrazione nello Sport.</li>
+		<li><strong>Personal Trainer 3° Livello ASI &amp; Nutrizione del Bodybuilder (SNS):</strong> Programmazione scientifica dell&apos;allenamento, ricomposizione corporea e coaching online.</li>
 	</ul>
 
 	<blockquote>
 		<p>
-			<em>Nota professionale: Pur avendo i titoli accademici, non sono iscritto all'ordine dei biologi, pertanto opero come Dottore in Nutrizione Umana e Farmacista, offrendo consulenza scientifica e divulgazione.</em>
+			<em>Nota professionale: I contenuti divulgativi e i percorsi di coaching sportivo, educazione alimentare e orientamento nutraceutico proposti su questo sito hanno finalità educative e di ottimizzazione dello stile di vita, e non sostituiscono visite mediche o prescrizioni dietoterapiche cliniche.</em>
 		</p>
 	</blockquote>
 
 	<h3>La mia Mission</h3>
 	<p>
-		Ho aperto questo spazio per combattere la disinformazione. Qui troverai articoli basati su studi scientifici reali, spiegati in modo semplice per aiutarti a fare scelte consapevoli per la tua salute e la tua performance.
+		Ho aperto questo spazio per combattere la disinformazione su nutrizione, integratori e allenamento. Qui trovi articoli e video basati su studi reali, affiancati da strumenti digitali e percorsi di coaching strutturati per chi vuole risultati concreti nel lungo periodo.
 	</p>
-
 </Layout>

@@ -2,14 +2,18 @@
 import BaseHead from '../components/BaseHead.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
-import { SITE_TITLE, SITE_DESCRIPTION } from '../consts';
 import { getCollection } from 'astro:content';
 import FormattedDate from '../components/FormattedDate.astro';
 
-// Recupera gli ultimi 3 articoli del blog ordinati per data
-const posts = (await getCollection('blog')).sort(
-	(a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
-).slice(0, 3);
+const SITE_TITLE = 'Dr. Davide Ferraro | Coaching Ricomposizione, Allenamento & Educazione Alimentare';
+const SITE_DESCRIPTION =
+	'Vetrina ufficiale del Dr. Davide Ferraro: coaching di ricomposizione corporea, programmazione allenamento, educazione alimentare evidence-based e divulgazione scientifica su YouTube.';
+
+const posts = (await getCollection('blog'))
+	.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
+	.slice(0, 3);
+
+const web3FormsKey = import.meta.env.PUBLIC_WEB3FORMS_KEY || '';
 ---
 
 <!doctype html>
@@ -17,64 +21,452 @@ const posts = (await getCollection('blog')).sort(
 	<head>
 		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
 		<style>
-			.hero {
-				text-align: center;
-				padding: 4rem 0;
-				background: #f4f4f5;
-				border-radius: 12px;
-				margin-bottom: 3rem;
+			main {
+				width: 1100px;
+				max-width: calc(100% - 2em);
+				margin: 0 auto;
+				padding: 2rem 0 1rem;
 			}
-			.hero h1 { font-size: 3rem; margin-bottom: 0.5rem; color: #2c3e50; }
-			.hero p { font-size: 1.2rem; color: #555; max-width: 800px; margin: 0 auto; }
-			.hero-titles { font-weight: bold; color: #e74c3c; margin-bottom: 1rem; display: block;}
-			
-			.latest-posts { margin-top: 3rem; }
-			.latest-posts h2 { border-bottom: 2px solid #eee; padding-bottom: 0.5rem; margin-bottom: 2rem; }
-			
-			.post-grid {
+			.hero {
+				background: linear-gradient(135deg, #0f2438 0%, #16344f 100%);
+				color: #f8fafc;
+				border-radius: 18px;
+				padding: 3rem 2.5rem;
 				display: grid;
-				grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-				gap: 2rem;
+				grid-template-columns: 1.35fr 0.65fr;
+				gap: 2.5rem;
+				align-items: center;
+				box-shadow: 0 14px 36px rgba(15, 36, 56, 0.16);
+				margin-bottom: 3.5rem;
+			}
+			.hero-badge {
+				display: inline-block;
+				background: rgba(16, 185, 129, 0.16);
+				color: #5eead4;
+				border: 1px solid rgba(94, 234, 212, 0.35);
+				padding: 0.3rem 0.85rem;
+				border-radius: 999px;
+				font-size: 0.85rem;
+				font-weight: 600;
+				margin-bottom: 1rem;
+			}
+			.hero h1 {
+				font-size: 2.6rem;
+				line-height: 1.15;
+				margin: 0 0 1rem 0;
+				color: #ffffff;
+			}
+			.hero h1 span {
+				color: #2dd4bf;
+			}
+			.hero p {
+				color: #cbd5e1;
+				font-size: 1.08rem;
+				line-height: 1.6;
+				margin: 0 0 1.5rem 0;
+			}
+			.hero-ctas {
+				display: flex;
+				flex-wrap: wrap;
+				gap: 0.9rem;
+				margin-bottom: 1.5rem;
+			}
+			.btn-primary {
+				background: #10b981;
+				color: #042f2e;
+				font-weight: 700;
+				padding: 0.85rem 1.6rem;
+				border-radius: 10px;
+				text-decoration: none;
+				transition: transform 0.15s, background 0.15s;
+			}
+			.btn-primary:hover {
+				background: #34d399;
+				transform: translateY(-2px);
+				color: #042f2e;
+			}
+			.btn-ghost {
+				background: rgba(255, 255, 255, 0.08);
+				color: #ffffff;
+				border: 1px solid rgba(255, 255, 255, 0.22);
+				font-weight: 600;
+				padding: 0.85rem 1.4rem;
+				border-radius: 10px;
+				text-decoration: none;
+			}
+			.btn-ghost:hover {
+				background: rgba(255, 255, 255, 0.16);
+				color: #ffffff;
+			}
+			.hero-card {
+				background: rgba(255, 255, 255, 0.06);
+				border: 1px solid rgba(255, 255, 255, 0.14);
+				border-radius: 16px;
+				padding: 1.5rem;
+				text-align: center;
+			}
+			.avatar {
+				width: 120px;
+				height: 120px;
+				border-radius: 50%;
+				object-fit: cover;
+				border: 3px solid #2dd4bf;
+				margin: 0 auto 1rem;
+				display: block;
+			}
+			.hero-card h3 {
+				margin: 0 0 0.25rem;
+				color: #ffffff;
+				font-size: 1.2rem;
+			}
+			.hero-card .sub {
+				color: #5eead4;
+				font-size: 0.86rem;
+				margin: 0 0 1rem;
+			}
+			.cred-list {
 				list-style: none;
 				padding: 0;
+				margin: 0;
+				text-align: left;
+				display: flex;
+				flex-direction: column;
+				gap: 0.45rem;
+				font-size: 0.85rem;
+				color: #e2e8f0;
+			}
+			.section-head {
+				text-align: center;
+				max-width: 760px;
+				margin: 0 auto 2rem;
+			}
+			.section-head h2 {
+				color: #0f2438;
+				margin: 0 0 0.5rem;
+				font-size: 1.95rem;
+			}
+			.section-head p {
+				color: #475569;
+				margin: 0;
+				font-size: 1.02rem;
+			}
+			.cards-3 {
+				display: grid;
+				grid-template-columns: repeat(3, 1fr);
+				gap: 1.5rem;
+				margin-bottom: 3.5rem;
+			}
+			.card {
+				background: #ffffff;
+				border: 1px solid #e2e8f0;
+				border-radius: 14px;
+				padding: 1.75rem;
+				display: flex;
+				flex-direction: column;
+				justify-content: space-between;
+				box-shadow: 0 6px 20px rgba(15, 36, 56, 0.05);
+			}
+			.card.featured {
+				border: 2px solid #0d7a6b;
+				position: relative;
+			}
+			.card-tag {
+				display: inline-block;
+				font-size: 0.75rem;
+				font-weight: 700;
+				text-transform: uppercase;
+				letter-spacing: 0.6px;
+				color: #0d7a6b;
+				margin-bottom: 0.5rem;
+			}
+			.card h3 {
+				margin: 0 0 0.5rem;
+				color: #0f2438;
+				font-size: 1.25rem;
+			}
+			.card .desc {
+				color: #64748b;
+				font-size: 0.92rem;
+				margin: 0 0 1rem;
+			}
+			.card ul {
+				padding-left: 1.15rem;
+				margin: 0 0 1.5rem;
+				color: #334155;
+				font-size: 0.92rem;
+				line-height: 1.55;
+			}
+			.card-btn {
+				display: block;
+				text-align: center;
+				padding: 0.75rem 1rem;
+				border-radius: 10px;
+				text-decoration: none;
+				font-weight: 700;
+				font-size: 0.92rem;
+				background: #f1f5f9;
+				color: #0f2438;
+			}
+			.card.featured .card-btn {
+				background: #0d7a6b;
+				color: #ffffff;
+			}
+			.card-btn:hover {
+				opacity: 0.92;
+			}
+			.latest-posts {
+				margin-bottom: 3.5rem;
+			}
+			.post-grid {
+				display: grid;
+				grid-template-columns: repeat(3, 1fr);
+				gap: 1.5rem;
+				list-style: none;
+				padding: 0;
+				margin: 0;
 			}
 			.post-card {
-				border: 1px solid #eee;
-				border-radius: 8px;
+				border: 1px solid #e2e8f0;
+				border-radius: 12px;
 				overflow: hidden;
-				transition: transform 0.2s;
+				background: #ffffff;
+				transition: transform 0.2s, box-shadow 0.2s;
 			}
-			.post-card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
-			.post-card img { width: 100%; height: 200px; object-fit: cover; }
-			.post-content { padding: 1.5rem; }
-			.title { margin: 0 0 0.5rem 0; font-size: 1.25rem; line-height: 1.2; }
-			.date { font-size: 0.85rem; color: #888; }
-			a { text-decoration: none; color: inherit; }
+			.post-card:hover {
+				transform: translateY(-4px);
+				box-shadow: 0 12px 24px rgba(15, 36, 56, 0.08);
+			}
+			.post-card a {
+				text-decoration: none;
+				color: inherit;
+			}
+			.post-card img {
+				width: 100%;
+				height: 185px;
+				object-fit: cover;
+				display: block;
+			}
+			.post-content {
+				padding: 1.15rem;
+			}
+			.post-content h4 {
+				margin: 0 0 0.4rem;
+				font-size: 1.05rem;
+				line-height: 1.3;
+				color: #0f2438;
+			}
+			.post-content .date {
+				font-size: 0.82rem;
+				color: #64748b;
+				margin: 0;
+			}
+			.waitlist-box {
+				background: #f8fafc;
+				border: 1px solid #cbd5e1;
+				border-radius: 16px;
+				padding: 2.5rem;
+				max-width: 780px;
+				margin: 0 auto 2rem;
+			}
+			.form-grid {
+				display: grid;
+				grid-template-columns: 1fr 1fr;
+				gap: 1rem;
+			}
+			.form-group {
+				display: flex;
+				flex-direction: column;
+				gap: 0.35rem;
+			}
+			.form-group.full {
+				grid-column: span 2;
+			}
+			.form-group label {
+				font-size: 0.88rem;
+				font-weight: 600;
+				color: #0f2438;
+			}
+			.form-group input,
+			.form-group select,
+			.form-group textarea {
+				padding: 0.72rem 0.9rem;
+				border: 1px solid #cbd5e1;
+				border-radius: 8px;
+				font-size: 0.95rem;
+				font-family: inherit;
+				background: #ffffff;
+				color: #0f2438;
+			}
+			.privacy-row {
+				display: flex;
+				align-items: flex-start;
+				gap: 0.6rem;
+				font-size: 0.84rem;
+				color: #475569;
+				margin: 0.5rem 0 1.25rem;
+			}
+			.submit-btn {
+				width: 100%;
+				padding: 0.9rem 1.5rem;
+				background: #0d7a6b;
+				color: #ffffff;
+				border: none;
+				border-radius: 10px;
+				font-size: 1rem;
+				font-weight: 700;
+				cursor: pointer;
+			}
+			.submit-btn:hover {
+				background: #0f2438;
+			}
+			.form-feedback {
+				margin-top: 1rem;
+				padding: 0.9rem 1rem;
+				border-radius: 8px;
+				font-size: 0.92rem;
+				display: none;
+			}
+			.form-feedback.ok {
+				display: block;
+				background: #ecfdf5;
+				border: 1px solid #10b981;
+				color: #065f46;
+			}
+			.form-feedback.err {
+				display: block;
+				background: #fef2f2;
+				border: 1px solid #ef4444;
+				color: #991b1b;
+			}
+			@media (max-width: 860px) {
+				.hero {
+					grid-template-columns: 1fr;
+					padding: 2rem 1.5rem;
+				}
+				.hero h1 {
+					font-size: 2rem;
+				}
+				.cards-3,
+				.post-grid,
+				.form-grid {
+					grid-template-columns: 1fr;
+				}
+				.form-group.full {
+					grid-column: span 1;
+				}
+				.waitlist-box {
+					padding: 1.5rem;
+				}
+			}
 		</style>
 	</head>
 	<body>
 		<Header />
 		<main>
-			
-			<div class="hero">
-				<h1>Dr. Davide Ferraro</h1>
-				<span class="hero-titles">Farmacista | Dottore in Nutrizione Umana | Personal Trainer | Diplomato SANIS</span>
-				<p>
-					Divulgazione scientifica su nutrizione, integrazione e benessere. 
-					Niente mode, solo biochimica e fisiologia applicate alla vita reale.
-				</p>
-			</div>
+			<!-- HERO VETRINA -->
+			<section class="hero">
+				<div>
+					<span class="hero-badge">Coaching Evidence-Based &bull; Ricomposizione &amp; Divulgazione</span>
+					<h1>
+						Scienza, Metodo e <span>Ricomposizione Corporea.</span>
+					</h1>
+					<p>
+						Niente mode né schede copia-incolla. Unisco oltre 15 anni di esperienza in ambito farmaceutico, due lauree magistrali, specializzazione sportiva e strumenti digitali proprietari per guidarti su <strong>allenamento, educazione alimentare e integrazione razionale</strong>.
+					</p>
+					<div class="hero-ctas">
+						<a href="#lista-attesa" class="btn-primary">Entra in Lista d&apos;Attesa →</a>
+						<a href="/blog" class="btn-ghost">Leggi i 37 Articoli &amp; Video</a>
+					</div>
+				</div>
 
+				<aside class="hero-card">
+					<img src="/davide-ferraro.png" alt="Dr. Davide Ferraro" class="avatar" />
+					<h3>Dr. Davide Ferraro</h3>
+					<p class="sub">Farmacista &amp; Dottore Magistrale in Scienze della Nutrizione Umana</p>
+					<ul class="cred-list">
+						<li>💊 Laurea Magistrale in Farmacia &bull; Ordine di Roma (n. 17720)</li>
+						<li>🎓 Laurea Magistrale in Scienze della Nutrizione Umana</li>
+						<li>🏥 Master II Liv. in Dietologia e Nutrizione (Humanitas)</li>
+						<li>🏅 Esperto in Nutrizione Sportiva (SANIS)</li>
+						<li>🏋️ Personal Trainer 3° Livello ASI</li>
+					</ul>
+				</aside>
+			</section>
+
+			<!-- PERCORSI COACHING -->
+			<section id="percorsi">
+				<div class="section-head">
+					<h2>I Percorsi (Prossime Aperture a Numero Chiuso)</h2>
+					<p>
+						Le nuove iscrizioni apriranno nei prossimi mesi: i posti saranno a numero chiuso e assegnati in ordine di lista d&apos;attesa.
+					</p>
+				</div>
+
+				<div class="cards-3">
+					<div class="card">
+						<div>
+							<span class="card-tag">Educazione &amp; Stile di Vita</span>
+							<h3>Educazione Alimentare &amp; Integrazione</h3>
+							<p class="desc">Per fare chiarezza su fabbisogni, macro e integratori senza estremismi.</p>
+							<ul>
+								<li>Impostazione pratica di educazione alimentare sostenibile</li>
+								<li>Gestione consapevole di calorie e macronutrienti</li>
+								<li>Orientamento nutraceutico basato sull&apos;evidenza</li>
+								<li>Check periodici di allineamento</li>
+							</ul>
+						</div>
+						<a href="#lista-attesa" class="card-btn">Entra in Lista d&apos;Attesa</a>
+					</div>
+
+					<div class="card featured">
+						<div>
+							<span class="card-tag">Più Richiesto</span>
+							<h3>Coaching Completo: Allenamento &amp; Ricomposizione</h3>
+							<p class="desc">Sinergia tra programmazione scientifica (Omni Workout App) ed educazione alimentare.</p>
+							<ul>
+								<li>Scheda personalizzata (palestra o home-gym) con progressioni</li>
+								<li>Accesso all&apos;ecosistema digitale Omni Workout App</li>
+								<li>Educazione alimentare e gestione macro ON/OFF</li>
+								<li>Consiglio integrazione sportiva (metodo SANIS)</li>
+								<li>Check bisettimanali su trend peso, misure e carichi</li>
+							</ul>
+						</div>
+						<a href="#lista-attesa" class="card-btn">Lista d&apos;Attesa Prioritaria →</a>
+					</div>
+
+					<div class="card">
+						<div>
+							<span class="card-tag">Avanzato</span>
+							<h3>Performance &amp; Bodybuilding</h3>
+							<p class="desc">Per atleti e amatori avanzati in fase di Lean Bulk o Minicut.</p>
+							<ul>
+								<li>Periodizzazione ipertrofia e forza (RPE/RIR, volumi)</li>
+								<li>Pianificazione cicli di massa, definizione e deload</li>
+								<li>Protocolli avanzati di integrazione sportiva</li>
+								<li>Analisi tecnica e monitoraggio parametri prestazionali</li>
+							</ul>
+						</div>
+						<a href="#lista-attesa" class="card-btn">Lista d&apos;Attesa Performance</a>
+					</div>
+				</div>
+			</section>
+
+			<!-- ULTIMI ARTICOLI YOUTUBE (AUTOMATICI) -->
 			<section class="latest-posts">
-				<h2>🆕 Ultimi Aggiornamenti</h2>
+				<div class="section-head">
+					<h2>Ultimi Articoli &amp; Video YouTube</h2>
+					<p>
+						Ogni nuovo video del canale viene pubblicato qui con il suo approfondimento scritto e le fonti.
+					</p>
+				</div>
 				<ul class="post-grid">
 					{
 						posts.map((post) => (
 							<li class="post-card">
 								<a href={`/blog/${post.id}/`}>
-									<img width={720} height={360} src={post.data.heroImage} alt="" />
+									<img width={720} height={360} src={post.data.heroImage} alt={post.data.title} />
 									<div class="post-content">
-										<h4 class="title">{post.data.title}</h4>
+										<h4>{post.data.title}</h4>
 										<p class="date">
 											<FormattedDate date={post.data.pubDate} />
 										</p>
@@ -84,12 +476,150 @@ const posts = (await getCollection('blog')).sort(
 						))
 					}
 				</ul>
-				<div style="text-align: center; margin-top: 2rem;">
-					<a href="/blog" style="text-decoration: underline;">Vedi tutti gli articoli →</a>
+				<div style="text-align: center; margin-top: 1.75rem;">
+					<a href="/blog" style="font-weight: 700; color: #0d7a6b; text-decoration: underline;">
+						Vedi tutti gli articoli →
+					</a>
 				</div>
 			</section>
 
+			<!-- LISTA D'ATTESA -->
+			<section id="lista-attesa">
+				<div class="section-head">
+					<h2>Lista d&apos;Attesa Prioritaria</h2>
+					<p>
+						Le nuove iscrizioni apriranno nei prossimi mesi: lascia i tuoi riferimenti e il tuo obiettivo per ricevere l&apos;avviso in anteprima e avere priorità sui primi posti disponibili.
+					</p>
+				</div>
+
+				<div class="waitlist-box">
+					<form id="waitlist-form" data-key={web3FormsKey}>
+						<input type="text" name="botcheck" style="display:none" tabindex="-1" autocomplete="off" />
+						<div class="form-grid">
+							<div class="form-group">
+								<label for="nome">Nome e Cognome *</label>
+								<input type="text" id="nome" name="nome" required placeholder="Mario Rossi" />
+							</div>
+							<div class="form-group">
+								<label for="email">Email *</label>
+								<input type="email" id="email" name="email" required placeholder="mario.rossi@email.com" />
+							</div>
+							<div class="form-group">
+								<label for="telefono">Telefono / WhatsApp (opzionale)</label>
+								<input type="tel" id="telefono" name="telefono" placeholder="+39 348 ..." />
+							</div>
+							<div class="form-group">
+								<label for="percorso">Percorso di interesse *</label>
+								<select id="percorso" name="percorso" required>
+									<option value="Coaching Completo: Allenamento & Ricomposizione">
+										Coaching Completo (Allenamento &amp; Ricomposizione)
+									</option>
+									<option value="Educazione Alimentare & Integrazione">
+										Educazione Alimentare &amp; Integrazione
+									</option>
+									<option value="Performance & Bodybuilding">Performance &amp; Bodybuilding</option>
+								</select>
+							</div>
+							<div class="form-group full">
+								<label for="obiettivo">Il tuo obiettivo e punto di partenza *</label>
+								<textarea
+									id="obiettivo"
+									name="obiettivo"
+									rows="4"
+									required
+									placeholder="Descrivi brevemente obiettivo, esperienza e quante volte a settimana ti alleni. Non inserire dati sanitari o referti medici."
+								></textarea>
+							</div>
+						</div>
+
+						<label class="privacy-row">
+							<input type="checkbox" id="privacy" name="privacy" required style="margin-top: 0.2rem;" />
+							<span>
+								Acconsento al trattamento dei dati di contatto per l&apos;iscrizione alla lista d&apos;attesa secondo l&apos;<a href="/privacy/" style="color: #0d7a6b; text-decoration: underline;">Informativa sulla Privacy</a> (GDPR). *
+							</span>
+						</label>
+
+						<button type="submit" id="submit-btn" class="submit-btn">
+							Iscriviti alla Lista d&apos;Attesa →
+						</button>
+						<div id="form-feedback" class="form-feedback" role="status"></div>
+					</form>
+				</div>
+			</section>
 		</main>
 		<Footer />
+
+		<script>
+			const form = document.getElementById('waitlist-form') as HTMLFormElement | null;
+			const feedback = document.getElementById('form-feedback');
+			const submitBtn = document.getElementById('submit-btn') as HTMLButtonElement | null;
+
+			if (form && feedback && submitBtn) {
+				form.addEventListener('submit', async (e) => {
+					e.preventDefault();
+					const fd = new FormData(form);
+					if (fd.get('botcheck')) return;
+
+					const nome = String(fd.get('nome') || '');
+					const email = String(fd.get('email') || '');
+					const telefono = String(fd.get('telefono') || 'Non indicato');
+					const percorso = String(fd.get('percorso') || '');
+					const obiettivo = String(fd.get('obiettivo') || '');
+					const key = form.dataset.key || '';
+
+					if (!key) {
+						const subject = encodeURIComponent(`Lista d'Attesa — ${percorso} (${nome})`);
+						const body = encodeURIComponent(
+							`Nome: ${nome}\nEmail: ${email}\nTelefono: ${telefono}\nPercorso: ${percorso}\n\nObiettivo:\n${obiettivo}`
+						);
+						window.location.href = `mailto:info@davideferraro.com?subject=${subject}&body=${body}`;
+						feedback.className = 'form-feedback ok';
+						feedback.textContent =
+							'Si sta aprendo il tuo client email precompilato verso info@davideferraro.com per completare l’iscrizione.';
+						return;
+					}
+
+					submitBtn.disabled = true;
+					submitBtn.textContent = 'Invio in corso...';
+					feedback.className = 'form-feedback';
+
+					try {
+						const res = await fetch('https://api.web3forms.com/submit', {
+							method: 'POST',
+							headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+							body: JSON.stringify({
+								access_key: key,
+								subject: `Nuova iscrizione Lista d'Attesa — ${nome} (${percorso})`,
+								from_name: "davideferraro.com — Lista d'Attesa",
+								replyto: email,
+								nome,
+								email,
+								telefono,
+								percorso,
+								obiettivo,
+								botcheck: '',
+							}),
+						});
+						const data = await res.json();
+						if (res.ok && data.success) {
+							feedback.className = 'form-feedback ok';
+							feedback.textContent = `Grazie ${nome}! Iscrizione registrata: verrai ricontattato via email alla prossima apertura posti.`;
+							form.reset();
+						} else {
+							feedback.className = 'form-feedback err';
+							feedback.textContent =
+								'Errore durante l’invio. Riprova tra poco oppure scrivi direttamente a info@davideferraro.com.';
+						}
+					} catch {
+						feedback.className = 'form-feedback err';
+						feedback.textContent =
+							'Errore di connessione. Riprova tra poco oppure scrivi a info@davideferraro.com.';
+					} finally {
+						submitBtn.disabled = false;
+						submitBtn.textContent = "Iscriviti alla Lista d'Attesa →";
+					}
+				});
+			}
+		</script>
 	</body>
 </html>
