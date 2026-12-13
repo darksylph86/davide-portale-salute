@@ -6,9 +6,9 @@ import Footer from '../components/Footer.astro';
 import FormattedDate from '../components/FormattedDate.astro';
 import Header from '../components/Header.astro';
 
-type Props = CollectionEntry<'blog'>['data'] & { isArticle?: boolean };
+type Props = CollectionEntry<'blog'>['data'];
 
-const { title, description, pubDate, updatedDate, heroImage, isArticle = true } = Astro.props;
+const { title, description, pubDate, updatedDate, heroImage } = Astro.props;
 ---
 
 <html lang="it">
@@ -129,29 +129,6 @@ const { title, description, pubDate, updatedDate, heroImage, isArticle = true } 
 						Percorsi personalizzati di <strong>Coaching Allenamento (Omni Workout App)</strong>, ricomposizione corporea ed educazione alimentare basati sull&apos;evidenza. Posti a numero chiuso.
 					</p>
 					<a href="/#lista-attesa">Entra in Lista d&apos;Attesa Prioritaria →</a>
-				</div>
-
-				<div class="cta-box cta-amazon">
-					<h3 style="margin-top: 0; color: #2c3e50;">
-						{isArticle ? 'Ti è piaciuto questo articolo?' : 'Vuoi supportare questo progetto?'}
-					</h3>
-					<p style="font-size: 1.05rem; color: #555; line-height: 1.6;">
-						La divulgazione scientifica richiede tempo e studio. Se apprezzi il mio lavoro e vuoi supportare il progetto, puoi farlo in modo semplice e gratuito.
-					</p>
-					<p style="font-weight: bold; color: #e74c3c;">
-						🛍️ Acquista i tuoi integratori preferiti tramite il mio link affiliato:
-					</p>
-					<a
-						href="https://amzn.to/3YR3U1W"
-						target="_blank"
-						rel="noopener noreferrer"
-						style="display: inline-block; background: #e74c3c; color: white; padding: 0.9rem 1.8rem; border-radius: 50px; text-decoration: none; font-weight: bold; margin-top: 0.75rem;"
-					>
-						Vai allo Store Consigliato →
-					</a>
-					<p style="font-size: 0.88rem; color: #888; margin-top: 1.25rem; margin-bottom: 0;">
-						<em>A te non costa nulla in più, ma una piccola percentuale del tuo acquisto aiuta a mantenere attivo questo sito. Grazie!</em>
-					</p>
 				</div>
 			</div>
 		</main>
