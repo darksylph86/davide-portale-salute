@@ -372,8 +372,8 @@ const posts = (await getCollection('blog'))
 						Niente mode né schede copia-incolla. Unisco oltre 15 anni di esperienza in ambito farmaceutico, due lauree magistrali, specializzazione sportiva e strumenti digitali proprietari per guidarti su <strong>allenamento, educazione alimentare e integrazione razionale</strong>.
 					</p>
 					<div class="hero-ctas">
-						<a href="#lista-attesa" class="btn-primary">Entra in Lista d&apos;Attesa →</a>
-						<a href="/blog" class="btn-ghost">Leggi i 37 Articoli &amp; Video</a>
+						<a href="/blog" class="btn-primary">Leggi gli Articoli &amp; Video →</a>
+						<a href="https://www.youtube.com/@davideferraro" target="_blank" rel="noopener noreferrer" class="btn-ghost">Canale YouTube</a>
 					</div>
 				</div>
 
@@ -391,12 +391,12 @@ const posts = (await getCollection('blog'))
 				</aside>
 			</section>
 
-			<!-- PERCORSI COACHING -->
+			<!-- AREE TEMATICHE -->
 			<section id="percorsi">
 				<div class="section-head">
-					<h2>I Percorsi (Prossime Aperture a Numero Chiuso)</h2>
+					<h2>Aree di Divulgazione &amp; Metodo</h2>
 					<p>
-						Le nuove iscrizioni apriranno nei prossimi mesi: i posti saranno a numero chiuso e assegnati in ordine di lista d&apos;attesa.
+						I pilastri su cui si basano i contenuti del portale e del canale YouTube: rigore scientifico applicato alla pratica reale.
 					</p>
 				</div>
 
@@ -410,33 +410,30 @@ const posts = (await getCollection('blog'))
 								<li>Impostazione pratica di educazione alimentare sostenibile</li>
 								<li>Gestione consapevole di calorie e macronutrienti</li>
 								<li>Orientamento nutraceutico basato sull&apos;evidenza</li>
-								<li>Check periodici di allineamento</li>
+								<li>Lettura critica di esami clinici e biomarcatori</li>
 							</ul>
 						</div>
-						<a href="#lista-attesa" class="card-btn">Entra in Lista d&apos;Attesa</a>
 					</div>
 
 					<div class="card featured">
 						<div>
-							<span class="card-tag">Più Richiesto</span>
-							<h3>Coaching Completo: Allenamento &amp; Ricomposizione</h3>
-							<p class="desc">Sinergia tra programmazione scientifica (Omni Workout App) ed educazione alimentare.</p>
+							<span class="card-tag">Focus Principale</span>
+							<h3>Allenamento &amp; Ricomposizione</h3>
+							<p class="desc">Sinergia tra programmazione scientifica dell&apos;allenamento ed educazione alimentare.</p>
 							<ul>
-								<li>Scheda personalizzata (palestra o home-gym) con progressioni</li>
-								<li>Accesso all&apos;ecosistema digitale Omni Workout App</li>
+								<li>Programmazione contro resistenze (palestra e home-gym)</li>
+								<li>Progressione dei carichi e gestione del volume</li>
 								<li>Educazione alimentare e gestione macro ON/OFF</li>
-								<li>Consiglio integrazione sportiva (metodo SANIS)</li>
-								<li>Check bisettimanali su trend peso, misure e carichi</li>
+								<li>Integrazione sportiva razionale (metodo SANIS)</li>
 							</ul>
 						</div>
-						<a href="#lista-attesa" class="card-btn">Lista d&apos;Attesa Prioritaria →</a>
 					</div>
 
 					<div class="card">
 						<div>
 							<span class="card-tag">Avanzato</span>
 							<h3>Performance &amp; Bodybuilding</h3>
-							<p class="desc">Per atleti e amatori avanzati in fase di Lean Bulk o Minicut.</p>
+							<p class="desc">Approfondimenti per atleti e amatori avanzati in fase di Lean Bulk o Minicut.</p>
 							<ul>
 								<li>Periodizzazione ipertrofia e forza (RPE/RIR, volumi)</li>
 								<li>Pianificazione cicli di massa, definizione e deload</li>
@@ -444,7 +441,6 @@ const posts = (await getCollection('blog'))
 								<li>Analisi tecnica e monitoraggio parametri prestazionali</li>
 							</ul>
 						</div>
-						<a href="#lista-attesa" class="card-btn">Lista d&apos;Attesa Performance</a>
 					</div>
 				</div>
 			</section>
@@ -481,129 +477,7 @@ const posts = (await getCollection('blog'))
 				</div>
 			</section>
 
-			<!-- LISTA D'ATTESA -->
-			<section id="lista-attesa">
-				<div class="section-head">
-					<h2>Lista d&apos;Attesa Prioritaria</h2>
-					<p>
-						Le nuove iscrizioni apriranno nei prossimi mesi: lascia i tuoi riferimenti e il tuo obiettivo per ricevere l&apos;avviso in anteprima e avere priorità sui primi posti disponibili.
-					</p>
-				</div>
-
-				<div class="waitlist-box">
-					<form id="waitlist-form">
-						<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
-						<div class="form-grid">
-							<div class="form-group">
-								<label for="nome">Nome e Cognome *</label>
-								<input type="text" id="nome" name="nome" required placeholder="Mario Rossi" />
-							</div>
-							<div class="form-group">
-								<label for="email">Email *</label>
-								<input type="email" id="email" name="email" required placeholder="mario.rossi@email.com" />
-							</div>
-							<div class="form-group">
-								<label for="telefono">Telefono / WhatsApp (opzionale)</label>
-								<input type="tel" id="telefono" name="telefono" placeholder="+39 348 ..." />
-							</div>
-							<div class="form-group">
-								<label for="percorso">Percorso di interesse *</label>
-								<select id="percorso" name="percorso" required>
-									<option value="Coaching Completo: Allenamento & Ricomposizione">
-										Coaching Completo (Allenamento &amp; Ricomposizione)
-									</option>
-									<option value="Educazione Alimentare & Integrazione">
-										Educazione Alimentare &amp; Integrazione
-									</option>
-									<option value="Performance & Bodybuilding">Performance &amp; Bodybuilding</option>
-								</select>
-							</div>
-							<div class="form-group full">
-								<label for="obiettivo">Il tuo obiettivo e punto di partenza *</label>
-								<textarea
-									id="obiettivo"
-									name="obiettivo"
-									rows="4"
-									required
-									placeholder="Descrivi brevemente obiettivo, esperienza e quante volte a settimana ti alleni. Non inserire dati sanitari o referti medici."
-								></textarea>
-							</div>
-						</div>
-
-						<label class="privacy-row">
-							<input type="checkbox" id="privacy" name="privacy" required style="margin-top: 0.2rem;" />
-							<span>
-								Acconsento al trattamento dei dati di contatto per l&apos;iscrizione alla lista d&apos;attesa secondo l&apos;<a href="/privacy/" style="color: #0d7a6b; text-decoration: underline;">Informativa sulla Privacy</a> (GDPR). *
-							</span>
-						</label>
-
-						<button type="submit" id="submit-btn" class="submit-btn">
-							Iscriviti alla Lista d&apos;Attesa →
-						</button>
-						<div id="form-feedback" class="form-feedback" role="status"></div>
-					</form>
-				</div>
-			</section>
 		</main>
 		<Footer />
-
-		<script>
-			const form = document.getElementById('waitlist-form') as HTMLFormElement | null;
-			const feedback = document.getElementById('form-feedback');
-			const submitBtn = document.getElementById('submit-btn') as HTMLButtonElement | null;
-
-			if (form && feedback && submitBtn) {
-				form.addEventListener('submit', async (e) => {
-					e.preventDefault();
-					const fd = new FormData(form);
-					if (fd.get('_honey')) return;
-
-					const nome = String(fd.get('nome') || '');
-					const email = String(fd.get('email') || '');
-					const telefono = String(fd.get('telefono') || 'Non indicato');
-					const percorso = String(fd.get('percorso') || '');
-					const obiettivo = String(fd.get('obiettivo') || '');
-
-					submitBtn.disabled = true;
-					submitBtn.textContent = 'Invio in corso...';
-					feedback.className = 'form-feedback';
-
-					try {
-						const res = await fetch('https://formsubmit.co/ajax/info@davideferraro.com', {
-							method: 'POST',
-							headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-							body: JSON.stringify({
-								Nome: nome,
-								Email: email,
-								Telefono: telefono,
-								Percorso: percorso,
-								Obiettivo: obiettivo,
-								_replyto: email,
-								_subject: `Nuova iscrizione Lista d'Attesa — ${nome} (${percorso})`,
-								_template: 'table',
-								_captcha: 'false',
-							}),
-						});
-						const data = await res.json();
-						if (res.ok && (data.success === 'true' || data.success === true)) {
-							feedback.className = 'form-feedback ok';
-							feedback.textContent = `Grazie ${nome}! Iscrizione registrata: verrai ricontattato via email alla prossima apertura posti.`;
-							form.reset();
-						} else {
-							feedback.className = 'form-feedback err';
-							feedback.textContent =
-								'Errore durante l’invio. Riprova tra poco oppure scrivi direttamente a info@davideferraro.com.';
-						}
-					} catch {
-						feedback.className = 'form-feedback err';
-						feedback.textContent =
-							'Errore di connessione. Riprova tra poco oppure scrivi a info@davideferraro.com.';
-					} finally {
-						submitBtn.disabled = false;
-						submitBtn.textContent = "Iscriviti alla Lista d'Attesa →";
-					}
-				});
-			}
-		</script>
 	</body>
 </html>
