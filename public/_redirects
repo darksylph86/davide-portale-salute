@@ -1,0 +1,21 @@
+# Redirect 301 da vecchi URL WordPress ai nuovi articoli Astro (recupero traffico SEO)
+/chisono /about/ 301
+/chisono/ /about/ 301
+/cookie /privacy/ 301
+/cookie/ /privacy/ 301
+/giant-set-definizione-e-tecnica /blog/video-ulxbrryro6o/ 301
+/giant-set-definizione-e-tecnica/ /blog/video-ulxbrryro6o/ 301
+/consumo-di-prugne-secche-e-valori-ematici /blog/video-i-ewqppumoa/ 301
+/consumo-di-prugne-secche-e-valori-ematici/ /blog/video-i-ewqppumoa/ 301
+/consumo-di-yogurt-e-riduzione-infiammazione /blog/video-qdcnw_qgnmg/ 301
+/consumo-di-yogurt-e-riduzione-infiammazione/ /blog/video-qdcnw_qgnmg/ 301
+/creatina-cosa-e-uso-in-ambito-sportivo-e-clinico /blog/video-y-lcjulretk/ 301
+/creatina-cosa-e-uso-in-ambito-sportivo-e-clinico/ /blog/video-y-lcjulretk/ 301
+/parametri-allenanti /blog/video-nqsdpihftgc/ 301
+/parametri-allenanti/ /blog/video-nqsdpihftgc/ 301
+/le-patate-vanno-pesate-crude-o-cotte /blog/video-8orxrnwg5li/ 301
+/le-patate-vanno-pesate-crude-o-cotte/ /blog/video-8orxrnwg5li/ 301
+/vitamina-d-devo-o-non-devo-prenderla /blog/ 301
+/vitamina-d-devo-o-non-devo-prenderla/ /blog/ 301
+/piramide-delle-priorita-nutrizionali /blog/ 301
+/piramide-delle-priorita-nutrizionali/ /blog/ 301

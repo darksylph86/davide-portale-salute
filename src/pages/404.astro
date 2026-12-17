@@ -1,0 +1,40 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+---
+
+<!doctype html>
+<html lang="it">
+	<head>
+		<BaseHead
+			title="Pagina non trovata (404) | Dr. Davide Ferraro"
+			description="La pagina richiesta non è disponibile su davideferraro.com."
+		/>
+		<meta name="robots" content="noindex" />
+	</head>
+	<body>
+		<Header />
+		<main style="max-width: 720px; margin: 4rem auto; padding: 0 1.25rem; text-align: center;">
+			<h1 style="font-size: 2.4rem; margin-bottom: 0.75rem;">Pagina non trovata (404)</h1>
+			<p style="color: #556270; margin-bottom: 2rem;">
+				Questo indirizzo potrebbe appartenere a una versione precedente del sito. Trovi tutti gli articoli aggiornati nella sezione Blog.
+			</p>
+			<div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+				<a
+					href="/"
+					style="padding: 0.8rem 1.4rem; border-radius: 10px; background: #0f2438; color: #fff; text-decoration: none; font-weight: 700;"
+				>
+					Torna alla Home
+				</a>
+				<a
+					href="/blog/"
+					style="padding: 0.8rem 1.4rem; border-radius: 10px; background: #0d7a6b; color: #fff; text-decoration: none; font-weight: 700;"
+				>
+					Vai agli Articoli &amp; Video →
+				</a>
+			</div>
+		</main>
+		<Footer />
+	</body>
+</html>
