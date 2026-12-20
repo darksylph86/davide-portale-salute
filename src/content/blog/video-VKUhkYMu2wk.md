@@ -1,5 +1,6 @@
 ---
 title: "Patata Dolce o Patata Gialla? Sciogliamo i Dubbi per una Scelta Consapevole"
+seoTitle: "Patata dolce o patata gialla? Come scegliere"
 description: "Quale patata scegliere per la tua salute? Analizziamo differenze nutrizionali tra patata dolce e gialla per aiutarti a fare la scelta migliore. Scopri la verità!"
 pubDate: 2022-09-18
 heroImage: "/video-VKUhkYMu2wk.jpg"

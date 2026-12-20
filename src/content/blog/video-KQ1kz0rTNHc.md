@@ -1,6 +1,7 @@
 ---
 title: "Proteine e Massa Muscolare: L'Importanza della Qualità per la Tua Crescita"
-description: "Scopri perché la qualità delle proteine è cruciale per la costruzione e il mantenimento della massa muscolare. Un'analisi scientifica essenziale per il tuo benessere."
+seoTitle: "Proteine e massa muscolare: quanto conta la qualità"
+description: "Quanto conta la qualità delle proteine per la crescita muscolare? Aminoacidi essenziali, leucina, fonti e distribuzione nella giornata."
 pubDate: 2022-10-26
 heroImage: "/video-KQ1kz0rTNHc.jpg"
 ---

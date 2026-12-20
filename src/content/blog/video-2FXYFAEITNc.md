@@ -1,5 +1,6 @@
 ---
 title: "Tè Verde: Oltre il Marketing, la Verità Nascosta per la Tua Salute"
+seoTitle: "Tè verde: oltre il marketing, la verità per la salute"
 description: Scopri se il tè verde è davvero un brucia-grassi e i rischi degli integratori concentrati. Guida esperta per un uso consapevole.
 pubDate: 2025-11-20
 heroImage: "/video-2FXYFAEITNc.jpg"

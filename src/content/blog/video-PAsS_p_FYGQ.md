@@ -1,5 +1,6 @@
 ---
 title: "Stallo nei progressi in palestra? Scopri il Wave Loading per superare i tuoi limiti"
+seoTitle: "Stallo in palestra? Il wave loading per superarlo"
 description: "Sei bloccato nei tuoi allenamenti? Il Wave Loading potrebbe essere la chiave per sbloccare nuovi livelli di forza e performance. Scopri come!"
 pubDate: 2025-11-17
 heroImage: "/video-PAsS_p_FYGQ.jpg"

@@ -1,5 +1,6 @@
 ---
 title: "Omega-3 e Emicrania: La Dieta Che Cambia il Mal di Testa Cronico"
+seoTitle: "Omega-3 ed emicrania: la dieta contro il mal di testa"
 description: "Scopri come una dieta ricca di omega-3 può ridurre frequenza e intensità delle emicranie. Un approccio naturale e scientificamente provato."
 pubDate: 2022-08-22
 heroImage: "/video-IZ_hl-HAvCY.jpg"

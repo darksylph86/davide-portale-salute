@@ -1,5 +1,6 @@
 ---
 title: "Il Vero Errore dello Sgarro nella Dieta Flessibile: 4 Strategie per Superarlo"
+seoTitle: "Sgarro nella dieta flessibile: 4 strategie per superarlo"
 description: "Scopri perché lo 'sgarro' compromette la tua dieta flessibile e come evitarlo con strategie scientifiche."
 pubDate: 2025-11-12
 heroImage: "/video-pL_GjXn5lyg.jpg"

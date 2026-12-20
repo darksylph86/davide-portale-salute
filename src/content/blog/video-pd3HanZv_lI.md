@@ -1,5 +1,6 @@
 ---
 title: "Tosse Persistente? L'Errore Comune dello Sciroppo e un Rimedio Naturale Efficace"
+seoTitle: "Tosse persistente? L'errore sciroppo e un rimedio naturale"
 description: "La tua tosse non passa? Scopri perché lo sciroppo potrebbe peggiorare la situazione e quale rimedio naturale offre sollievo."
 pubDate: 2025-12-06
 heroImage: "/video-pd3HanZv_lI.jpg"

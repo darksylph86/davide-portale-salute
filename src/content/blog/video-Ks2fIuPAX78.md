@@ -1,5 +1,6 @@
 ---
 title: "Perdi la Voce? Smetti Subito di Sussurrare per Salvare le Tue Corde Vocali"
+seoTitle: "Perdi la voce? Smetti di sussurrare e salva le corde vocali"
 description: "Scopri perché sussurrare quando hai la voce rotta è il peggior errore e cosa fare per recuperarla velocemente."
 pubDate: 2025-12-18
 heroImage: "/video-Ks2fIuPAX78.jpg"

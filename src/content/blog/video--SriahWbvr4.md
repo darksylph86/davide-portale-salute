@@ -1,5 +1,6 @@
 ---
 title: "Metabolismo e Invecchiamento: La Verità sul Rallentamento Metabolico"
+seoTitle: "Metabolismo e invecchiamento: la verità sul rallentamento"
 description: "Il metabolismo rallenta con l'età? Scopri cosa dice la scienza e come mantenerlo attivo. Verità e strategie per un benessere duraturo."
 pubDate: 2022-10-30
 heroImage: "/video--SriahWbvr4.jpg"

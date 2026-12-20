@@ -1,5 +1,6 @@
 ---
 title: "Ripetizione Massima RM: La Guida Completa per Principianti per Allenamenti Sicuri ed Efficaci"
+seoTitle: "Ripetizione massima (RM): guida per principianti"
 description: "Scopri cos'è la Ripetizione Massima (RM), come calcolarla e applicarla per allenamenti efficaci e sicuri. La guida definitiva per iniziare."
 pubDate: 2022-08-25
 heroImage: "/video-i1liGKvOC5I.jpg"

@@ -1,6 +1,7 @@
 ---
 title: "Ozempic e Semaglutide per Dimagrire: Il Lato Nascosto e i Rischi che Nessuno ti Dice"
-description: "Ozempic e Semaglutide promettono miracoli per il peso, ma è fondamentale conoscerne il lato meno discusso, inclusa la 'Faccia da Ozempic' e altri effetti collaterali."
+seoTitle: "Ozempic e semaglutide per dimagrire: i rischi nascosti"
+description: "Ozempic e semaglutide per dimagrire: come funzionano, quali rischi comportano e perché serve sempre la supervisione del medico."
 pubDate: 13 Jan 2026
 heroImage: "/video-O9sHpRjOzek.jpg"
 ---

@@ -1,5 +1,6 @@
 ---
 title: "Steatosi Epatica Non Alcolica e Zuccheri: Lo Studio che Svela il Legame"
+seoTitle: "Fegato grasso e zuccheri: lo studio che svela il legame"
 description: "Scopri l'impatto degli zuccheri sulla steatosi epatica non alcolica. Un'analisi approfondita basata su uno studio spagnolo del 2021."
 pubDate: 2022-11-03
 heroImage: "/video-vHYZ4fTB5vE.jpg"

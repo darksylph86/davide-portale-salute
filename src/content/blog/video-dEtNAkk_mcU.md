@@ -1,5 +1,6 @@
 ---
 title: "Ferro, Antibiotici e Intestino: Evita l'Errore che Distrugge il Tuo Microbioma"
+seoTitle: "Ferro, antibiotici e microbioma: l'errore da evitare"
 description: "Assumi ferro o antibiotici? Scopri come proteggere il tuo intestino da errori comuni e mantenere sano il tuo microbioma."
 pubDate: 07 Feb 2026
 heroImage: "/video-dEtNAkk_mcU.jpg"

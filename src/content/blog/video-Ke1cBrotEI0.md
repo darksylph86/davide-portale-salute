@@ -1,5 +1,6 @@
 ---
 title: "Ansia, Nebbia Mentale e Intestino: La Connessione Svelata dal Doc"
+seoTitle: "Ansia, nebbia mentale e intestino: la connessione"
 description: "Scopri come la salute del tuo intestino può influenzare ansia e nebbia mentale. Analisi approfondita dal Dott. Ferraro."
 pubDate: 2025-11-18
 heroImage: "/video-Ke1cBrotEI0.jpg"

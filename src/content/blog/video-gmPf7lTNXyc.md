@@ -1,8 +1,9 @@
 ---
 title: "Grasso Ostinato: Strategie Efficaci per Perderlo e Migliorare l'Estetica"
+seoTitle: "Grasso ostinato: strategie efficaci per perderlo"
 description: "Scopri perché il grasso ostinato persiste e quali strategie adottare per un approccio efficace al dimagrimento, migliorando sia la salute che l'estetica."
 pubDate: 2022-04-10
-heroImage: "/video-gmPf7lTNxYc.jpg"
+heroImage: "/video-gmPf7lTNXyc.jpg"
 ---
 
 Nel percorso verso il benessere, l'attenzione al proprio aspetto estetico è sempre più presente, a prescindere dal peso o dallo stato di salute generale. Molti di noi, pur seguendo uno stile di vita sano, si trovano a combattere con quel 'grasso ostinato' che sembra non voler proprio andare via. Quella pancia, quelle maniglie dell'amore, o quelle cosce che resistono ad ogni tentativo di miglioramento possono essere una fonte di frustrazione, e la ricerca di soluzioni efficaci diventa una priorità per molte persone.

@@ -1,6 +1,7 @@
 ---
 title: "Dieta Perfetta, Muscoli Vanno Via e Pancia Aumenta? Il Sonno È la Chiave"
-description: "Scopri perché una dieta impeccabile e allenamenti intensi non bastano se il tuo sonno è carente. Riveliamo il legame tra riposo, perdita muscolare e grasso addominale."
+seoTitle: "Dieta perfetta ma meno muscoli? La chiave è il sonno"
+description: "Perdi muscoli e metti pancia nonostante la dieta? Il sonno cambia la composizione corporea più di quanto pensi: ecco come e cosa fare."
 pubDate: 22 Jan 2026
 heroImage: "/video-8R7DEY2cirU.jpg"
 ---

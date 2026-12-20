@@ -1,5 +1,6 @@
 ---
 title: "Allenamento e Sonno Perfetto: La Guida Scientifica per Dormire Meglio"
+seoTitle: "Allenamento e sonno: la guida per dormire meglio"
 description: "Scopri come l'allenamento regolare può rivoluzionare la tua qualità del sonno. Una guida basata su studi scientifici per un riposo profondo."
 pubDate: 2022-12-05
 heroImage: "/video-aMVZ71liS90.jpg"

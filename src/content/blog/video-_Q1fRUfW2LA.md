@@ -1,5 +1,6 @@
 ---
 title: "Patate Dolci vs Patate Bianche: Qual è la Scelta Migliore per la Tua Salute?"
+seoTitle: "Patate dolci o bianche: quali sono meglio per la salute?"
 description: "Scopri le differenze nutrizionali e i benefici di patate dolci e patate bianche per una dieta equilibrata. La verità scientifica che devi conoscere."
 pubDate: 2025-11-01
 heroImage: "/video-_Q1fRUfW2LA.jpg"

@@ -1,6 +1,7 @@
 ---
 title: "Prugne Secche: Un Aiuto Naturale per Colesterolo e Infiammazione? I Risultati di Uno Studio"
-description: "Scopri come il consumo di prugne secche potrebbe influenzare positivamente i tuoi valori di colesterolo e i markers infiammatori. Approfondisci con il nostro esperto."
+seoTitle: "Prugne secche contro colesterolo e infiammazione?"
+description: "Prugne secche, colesterolo e infiammazione: cosa emerge da uno studio e come inserirle in un'alimentazione equilibrata."
 pubDate: 2023-01-19
 heroImage: "/video-i-eWQPpUMoA.jpg"
 ---

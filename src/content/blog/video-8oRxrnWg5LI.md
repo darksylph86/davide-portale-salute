@@ -1,5 +1,6 @@
 ---
 title: "Misurare il Successo: La Guida Essenziale per Pesare gli Alimenti nella Tua Dieta"
+seoTitle: "Pesare gli alimenti nella dieta: la guida essenziale"
 description: "Segui un piano alimentare? Scopri come pesare correttamente i cibi crudi e cotti per risultati ottimali. Consigli pratici e senza stress."
 pubDate: 2022-09-26
 heroImage: "/video-8oRxrnWg5LI.jpg"

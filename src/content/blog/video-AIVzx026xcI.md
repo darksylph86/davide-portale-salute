@@ -1,5 +1,6 @@
 ---
 title: "Densità Calorica: Comprendere la Chiave per Sazietà e Peso Forma"
+seoTitle: "Densità calorica: la chiave per sazietà e peso forma"
 description: "Esplora come la densità calorica influenzi la tua alimentazione e il benessere. Un concetto semplice ma potente per scelte consapevoli."
 pubDate: 2022-08-17
 heroImage: "/video-AIVzx026xcI.jpg"

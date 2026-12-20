@@ -1,5 +1,6 @@
 ---
 title: "Migliora il Tuo Allenamento: I Pilastri di Intensità, Volume e Densità"
+seoTitle: "Allenamento: intensità, volume e densità"
 description: "Scopri i tre fattori chiave per un allenamento più efficace e progressi costanti: intensità, volume e densità. Sblocca il tuo potenziale con la scienza."
 pubDate: 2022-02-04
 heroImage: "/video-NQsDpIHfTgc.jpg"

@@ -1,5 +1,6 @@
 ---
 title: "Giant Set: Come Massimizzare Intensità e Volume nel Tuo Allenamento"
+seoTitle: "Giant set: intensità e volume nel tuo allenamento"
 description: "Scopri la tecnica del Giant Set, un metodo avanzato per aumentare densità e volume allenante. Porta il tuo allenamento al livello successivo."
 pubDate: 2022-05-08
 heroImage: "/video-uLXbrRyRo6o.jpg"

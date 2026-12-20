@@ -1,5 +1,6 @@
 ---
 title: "Esami del sangue sballati dopo la palestra: la verita su CPK e transaminasi"
+seoTitle: "Esami del sangue sballati: CPK e transaminasi in palestra"
 description: "Hai trovato valori alterati negli esami del sangue dopo la palestra? Scopri perche CPK, creatinina e transaminasi possono sballarsi senza rischi."
 pubDate: 14 Dec 2026
 heroImage: "/video-PvUEFFfc6uM.jpg"

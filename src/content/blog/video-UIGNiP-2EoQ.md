@@ -1,5 +1,6 @@
 ---
 title: "Monitoraggio Glucosio: L'ultima moda benessere è davvero utile?"
+seoTitle: "Monitoraggio del glucosio: è davvero utile?"
 description: "Scopri se i sensori di glucosio sono una rivoluzione o una truffa per la tua salute."
 pubDate: 2025-12-14
 heroImage: "/video-UIGNiP-2EoQ.jpg"

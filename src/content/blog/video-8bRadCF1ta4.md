@@ -1,11 +1,12 @@
 ---
 title: Home Gym Essenziale L'Attrezzatura Migliore per un Workout Completo
+seoTitle: "Home gym essenziale: l'attrezzatura per un workout completo"
 description: Scopri l'attrezzatura indispensabile per allestire la tua home gym e allenarti efficacemente a casa con manubri, bilanciere e dischi. La guida completa.
 pubDate: 2022-09-13
 heroImage: "/video-8bRadCF1ta4.jpg"
 ---
 
-# Home Gym Essenziale: L'Attrezzatura Migliore per un Workout Completo
+## Home Gym Essenziale: L'Attrezzatura Migliore per un Workout Completo
 
 Cari appassionati di benessere e movimento,
 

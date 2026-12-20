@@ -1,5 +1,6 @@
 ---
 title: "Yogurt e Infiammazione Cronica: Scopri la Scienza Dietro i Latticini"
+seoTitle: "Yogurt e infiammazione cronica: cosa dice la scienza"
 description: "Il consumo di yogurt può davvero ridurre i marcatori dell'infiammazione cronica? Approfondiamo uno studio affascinante e le sue implicazioni."
 pubDate: 2022-08-31
 heroImage: "/video-qDCNw_QGnmg.jpg"

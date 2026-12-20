@@ -1,5 +1,6 @@
 ---
 title: "Sgonfia l'intestino: la scienza rivela un approccio sorprendente"
+seoTitle: "Intestino gonfio: un approccio scientifico sorprendente"
 description: "Stanco di pancia gonfia e disturbi intestinali? Forse la soluzione è aggiungere, non togliere. Scopri cosa dice la scienza."
 pubDate: 2025-12-08
 heroImage: "/video-xCFA83a3sT8.jpg"

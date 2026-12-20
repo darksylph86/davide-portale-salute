@@ -1,5 +1,6 @@
 ---
 title: "Magnesio: Stai Spendi Soldi Inutilmente? La Guida Completa per Scegliere il Migliore"
+seoTitle: "Magnesio: la guida per scegliere il migliore"
 description: "Stanchezza cronica o problemi digestivi? Forse stai scegliendo il magnesio sbagliato. Scopri la guida definitiva!"
 pubDate: 2025-11-29
 heroImage: "/video-ADQA3TMnMJo.jpg"

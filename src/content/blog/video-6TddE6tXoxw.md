@@ -1,5 +1,6 @@
 ---
 title: "Pancia Gonfia? Sgonfiati in 24 Ore con il Protocollo del Farmacista"
+seoTitle: "Pancia gonfia? Il protocollo del farmacista in 24 ore"
 description: "Scopri perché la tua pancia si gonfia e come ritrovare leggerezza in un solo giorno, seguendo un metodo scientifico."
 pubDate: 2025-11-25
 heroImage: "/video-6TddE6tXoxw.jpg"

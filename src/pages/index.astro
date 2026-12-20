@@ -5,9 +5,9 @@ import Footer from '../components/Footer.astro';
 import { getCollection } from 'astro:content';
 import FormattedDate from '../components/FormattedDate.astro';
 
-const SITE_TITLE = 'Dr. Davide Ferraro | Coaching Ricomposizione, Allenamento & Educazione Alimentare';
+const SITE_TITLE = 'Dr. Davide Ferraro | Allenamento, Nutrizione e Ricomposizione';
 const SITE_DESCRIPTION =
-	'Vetrina ufficiale del Dr. Davide Ferraro: coaching di ricomposizione corporea, programmazione allenamento, educazione alimentare evidence-based e divulgazione scientifica su YouTube.';
+	'Dr. Davide Ferraro: ricomposizione corporea, programmazione dell’allenamento, educazione alimentare evidence-based e divulgazione scientifica su YouTube.';
 
 const posts = (await getCollection('blog'))
 	.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
@@ -378,7 +378,7 @@ const posts = (await getCollection('blog'))
 				</div>
 
 				<aside class="hero-card">
-					<img src="/davide-ferraro.png" alt="Dr. Davide Ferraro" class="avatar" />
+					<img src="/davide-ferraro.webp" alt="Dr. Davide Ferraro" class="avatar" />
 					<h3>Dr. Davide Ferraro</h3>
 					<p class="sub">Farmacista &amp; Dottore Magistrale in Scienze della Nutrizione Umana</p>
 					<ul class="cred-list">

@@ -1,5 +1,6 @@
 ---
 title: "Creatina: La Guida Essenziale per Capire Cos'è e Come Usarla al Meglio"
+seoTitle: "Creatina: cos'è e come usarla al meglio"
 description: "Scopri la creatina con l'esperto: cos'è, come funziona e le migliori strategie per integrarla nella tua routine sportiva in modo efficace e sicuro."
 pubDate: 2023-02-04
 heroImage: "/video-y-lcjULreTk.jpg"

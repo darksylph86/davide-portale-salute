@@ -1,5 +1,6 @@
 ---
 title: "Sconfiggi l'Odio per le Verdure: 4 Strategie Scientifiche per Amare la Salute"
+seoTitle: "Odi le verdure? 4 strategie scientifiche per amarle"
 description: "Odii le verdure? Non sei solo! Scopri 4 strategie scientifiche per superare l'avversione e abbracciare il gusto della salute."
 pubDate: 2025-11-06
 heroImage: "/video-ZwVFZE6feTQ.jpg"

@@ -1,5 +1,6 @@
 ---
 title: "Alimenti Processati ed Ultraprocessati: Capire la Differenza per una Scelta Salutare"
+seoTitle: "Alimenti processati e ultraprocessati: le differenze"
 description: "Distinguere tra alimenti processati e ultraprocessati è cruciale per una dieta equilibrata. Scopri cosa evitare e come fare scelte informate."
 pubDate: 2022-11-14
 heroImage: "/video-pGzneR9bPmU.jpg"

@@ -1,6 +1,7 @@
 ---
 title: "Scopri la Neuroprotezione: Catechine del Tè Verde e Resveratrolo, Alleati per il Tuo Cervello"
-description: "Esplora le ultime scoperte sulla neuroprotezione. Scopri come le catechine del tè verde e il resveratrolo supportano la salute del tuo cervello. Un approccio naturale e potente."
+seoTitle: "Neuroprotezione: catechine del tè verde e resveratrolo"
+description: "Catechine del tè verde e resveratrolo: cosa dicono gli studi sul loro possibile ruolo nella protezione del cervello."
 pubDate: 2022-11-17
 heroImage: "/video-RMViYxouo4A.jpg"
 ---

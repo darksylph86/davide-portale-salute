@@ -7,6 +7,8 @@ const blog = defineCollection({
 	// Type-check frontmatter using a schema
 	schema: z.object({
 		title: z.string(),
+		// Titolo breve (max 65) per il tag <title>; se manca si usa title
+		seoTitle: z.string().optional(),
 		description: z.string(),
 		pubDate: z.coerce.date(),
 		updatedDate: z.coerce.date().optional(),
