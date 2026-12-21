@@ -1,6 +1,6 @@
 ---
 import { Image } from 'astro:assets';
-import type { CollectionEntry } from 'astro:content';
+import { type CollectionEntry, getCollection } from 'astro:content';
 import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
 import FormattedDate from '../components/FormattedDate.astro';
@@ -9,11 +9,72 @@ import Header from '../components/Header.astro';
 type Props = CollectionEntry<'blog'>['data'];
 
 const { title, seoTitle, description, pubDate, updatedDate, heroImage } = Astro.props;
+
+const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
+const imageUrl = typeof heroImage === 'string' ? heroImage : undefined;
+
+// Autore: stessi dati ovunque, cosi Google collega gli articoli a una persona reale.
+const author = {
+	'@type': 'Person',
+	name: 'Davide Ferraro',
+	honorificPrefix: 'Dr.',
+	jobTitle: 'Farmacista, Dottore Magistrale in Scienze della Nutrizione Umana',
+	url: new URL('/about/', Astro.site).href,
+	sameAs: ['https://www.youtube.com/@davideferraro', 'https://www.instagram.com/dr.ferrarodavide/'],
+};
+
+const jsonLd = {
+	'@context': 'https://schema.org',
+	'@type': 'BlogPosting',
+	headline: title,
+	description,
+	inLanguage: 'it',
+	datePublished: pubDate.toISOString(),
+	dateModified: (updatedDate ?? pubDate).toISOString(),
+	mainEntityOfPage: pageUrl,
+	...(imageUrl ? { image: new URL(imageUrl, Astro.site).href } : {}),
+	author,
+	publisher: author,
+};
+
+// Articoli correlati: per parole in comune tra titolo e descrizione, con gli ultimi pubblicati come ripiego.
+const STOP = new Set(
+	'come cosa quale quali della delle dello dagli degli nella nelle sulla sulle alla alle dopo prima senza anche solo sono tuoi tuoi suoi cosi quando dove perche guida scopri vero'.split(
+		' ',
+	),
+);
+const words = (s: string) =>
+	new Set(
+		s
+			.toLowerCase()
+			.normalize('NFD')
+			.replace(/[\u0300-\u036f]/g, '')
+			.split(/[^a-z0-9]+/)
+			.filter((w) => w.length > 3 && !STOP.has(w)),
+	);
+const mine = words(`${title} ${description}`);
+const all = (await getCollection('blog')).filter((p) => `/blog/${p.id}/` !== Astro.url.pathname);
+const related = all
+	.map((p) => {
+		const theirs = words(`${p.data.title} ${p.data.description}`);
+		let score = 0;
+		for (const w of theirs) if (mine.has(w)) score++;
+		return { p, score };
+	})
+	.sort((a, b) => b.score - a.score || b.p.data.pubDate.valueOf() - a.p.data.pubDate.valueOf())
+	.slice(0, 3)
+	.map(({ p }) => p);
 ---
 
 <html lang="it">
 	<head>
-		<BaseHead title={seoTitle ?? title} description={description} />
+		<BaseHead
+			title={seoTitle ?? title}
+			description={description}
+			type="article"
+			imageUrl={imageUrl}
+			jsonLd={jsonLd}
+		/>
 		<style>
 			main {
 				width: calc(100% - 2em);
@@ -51,6 +112,30 @@ const { title, seoTitle, description, pubDate, updatedDate, heroImage } = Astro.
 			}
 			.last-updated-on {
 				font-style: italic;
+			}
+			.author-box {
+				margin: 2.5rem 0 1.5rem;
+				padding: 1rem 1.25rem;
+				border-left: 4px solid #10b981;
+				background: #f8f9fa;
+				border-radius: 0 10px 10px 0;
+				display: grid;
+				gap: 0.25rem;
+				font-size: 0.95rem;
+			}
+			.related {
+				margin: 1.5rem 0 0;
+			}
+			.related h2 {
+				font-size: 1.25rem;
+				margin: 0 0 0.5rem;
+			}
+			.related ul {
+				margin: 0;
+				padding-left: 1.2rem;
+			}
+			.related li {
+				margin: 0.4rem 0;
 			}
 			.cta-stack {
 				max-width: 760px;
@@ -119,6 +204,27 @@ const { title, seoTitle, description, pubDate, updatedDate, heroImage } = Astro.
 						<hr />
 					</div>
 					<slot />
+					<aside class="author-box">
+						<strong>Dr. Davide Ferraro</strong>
+						<span>
+							Farmacista (Ordine di Roma n. 17720), Dottore Magistrale in Scienze della Nutrizione Umana.
+							<a href="/about/">Chi sono</a>
+						</span>
+					</aside>
+					{
+						related.length > 0 && (
+							<nav class="related" aria-label="Articoli correlati">
+								<h2>Potrebbe interessarti anche</h2>
+								<ul>
+									{related.map((p) => (
+										<li>
+											<a href={`/blog/${p.id}/`}>{p.data.title}</a>
+										</li>
+									))}
+								</ul>
+							</nav>
+						)
+					}
 				</div>
 			</article>
 
