@@ -2,6 +2,7 @@
 title: "Zuccheri: Capire il Lattosio e l'Intolleranza Alimentare"
 description: "Scopri cos'è il lattosio, dove si trova e come funziona l'intolleranza. Una guida chiara per la tua salute digestiva."
 pubDate: 2022-10-24
+updatedDate: 2026-12-27
 heroImage: "/video-r76JZVyPuKQ.jpg"
 ---
 
@@ -13,7 +14,7 @@ Oggi desideriamo fare chiarezza su questo disaccaride, fornendovi le informazion
 
 ### Cos'è il Lattosio? L'Identikit di un Disaccaride
 
-Il lattosio è, per definizione, uno zucchero complesso, più precisamente un disaccaride. Questo significa che è composto da due molecole di zuccheri più semplici (monosaccaridi) unite tra loro: il glucosio e il galattosio. Questa struttura chimica è fondamentale per capire come il nostro corpo lo elabora.
+Il lattosio è uno zucchero semplice, più precisamente un disaccaride. Questo significa che è composto da due molecole di zuccheri più semplici (monosaccaridi) unite tra loro: il glucosio e il galattosio. Questa struttura chimica è fondamentale per capire come il nostro corpo lo elabora.
 
 La sua presenza è principalmente associata al latte e ai suoi derivati, tanto che è comunemente chiamato lo 'zucchero del latte'. Tuttavia, è importante notare che il lattosio può nascondersi anche in altri alimenti e prodotti, rendendo la sua identificazione non sempre immediata.
 
@@ -29,6 +30,8 @@ Il problema sorge quando il nostro organismo non produce una quantità sufficien
 
 L'interazione tra lattosio indigerito e batteri del colon porta alla fermentazione, un processo che può generare una serie di sintomi gastrointestinali spiacevoli e ben noti, come gonfiore addominale, crampi, flatulenza e diarrea. Questa condizione è ciò che definiamo intolleranza al lattosio.
 
+Nella maggior parte dei casi la lattasi cala da sola dopo l'infanzia, per ragioni genetiche: è l'intolleranza primaria. Esiste però anche un'intolleranza **secondaria**, che compare quando qualcosa danneggia l'intestino tenue, per esempio una gastroenterite, la celiachia o il morbo di Crohn. In questi casi, curando la causa, la tolleranza al lattosio può tornare. Per questo, se i sintomi compaiono all'improvviso o durano, conviene parlarne con il medico prima di togliere il latte da soli.
+
 È importante distinguere l'intolleranza dall'allergia al latte, che è una reazione immunitaria alle proteine del latte, molto diversa e potenzialmente più grave. L'intolleranza al lattosio è una condizione comune e gestibile.
 
 ### Gestire l'Intolleranza: Cosa Fare?
@@ -36,10 +39,6 @@ L'interazione tra lattosio indigerito e batteri del colon porta alla fermentazio
 Se sospettate di soffrire di intolleranza al lattosio, il primo passo è consultare un professionista della salute. Un medico o un nutrizionista può aiutarvi a ottenere una diagnosi accurata e a elaborare un piano alimentare personalizzato. Non tutti reagiscono allo stesso modo al lattosio; alcune persone possono tollerarne piccole quantità, mentre altre devono evitarlo completamente.
 
 Esistono oggi molte opzioni a basso contenuto di lattosio o senza lattosio disponibili sul mercato, oltre a enzimi lattasi da assumere prima dei pasti. La consapevolezza degli alimenti che lo contengono e la lettura attenta delle etichette sono strumenti preziosi.
-
-Per approfondire ulteriormente l'argomento e avere un quadro ancora più chiaro su questo disaccaride e la sua intolleranza, vi invitiamo a guardare il video che abbiamo selezionato per voi. Il Dr. Ferraro, con la sua consueta chiarezza ed empatia, vi guiderà attraverso l'identikit del lattosio e vi offrirà preziose informazioni.
-
-<iframe width="100%" height="450" src="https://www.youtube.com/embed/r76JZVyPuKQ" frameborder="0" allowfullscreen></iframe>
 
 Comprendere il lattosio e la sua intolleranza è un passo essenziale per vivere meglio e godere appieno del cibo, senza timori o disagi. Ricordate, la conoscenza è il primo passo verso il benessere.
 

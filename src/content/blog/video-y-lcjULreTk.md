@@ -3,6 +3,7 @@ title: "Creatina: La Guida Essenziale per Capire Cos'è e Come Usarla al Meglio"
 seoTitle: "Creatina: cos'è e come usarla al meglio"
 description: "Scopri la creatina con l'esperto: cos'è, come funziona e le migliori strategie per integrarla nella tua routine sportiva in modo efficace e sicuro."
 pubDate: 2023-02-04
+updatedDate: 2026-12-27
 heroImage: "/video-y-lcjULreTk.jpg"
 ---
 
@@ -15,10 +16,6 @@ La creatina è un composto organico azotato che si trova naturalmente nel nostro
 ### Come Funziona la Creatina nel Nostro Corpo
 
 Il meccanismo d'azione della creatina è affascinante e diretto. Quando i nostri muscoli lavorano intensamente, utilizzano una molecola chiamata ATP (adenosina trifosfato) come fonte di energia. L'ATP, una volta utilizzata, si trasforma in ADP (adenosina difosfato). Qui entra in gioco la creatina: essa aiuta a convertire rapidamente l'ADP nuovamente in ATP, ricaricando le 'batterie' dei muscoli. Questo significa che avere maggiori scorte di creatina permette ai muscoli di mantenere alta l'intensità durante esercizi esplosivi, come sollevamento pesi, sprint o salti, per un tempo leggermente più lungo, ritardando l'affaticamento e migliorando la performance.
-
-Per un'analisi più dettagliata e approfondita, ti invitiamo a guardare il video del Dott. Davide Ferraro, che spiega in modo chiaro e conciso tutto ciò che c'è da sapere sulla creatina:
-
-<iframe width="100%" height="450" src="https://www.youtube.com/embed/y-lcjULreTk" frameborder="0" allowfullscreen></iframe>
 
 ### Chi Può Beneficiare della Creatina e Come Usarla
 
@@ -33,7 +30,7 @@ La creatina è particolarmente efficace per gli atleti e gli sportivi che pratic
 Il tipo di creatina più studiato e raccomandato è la **creatina monoidrato**. Le modalità di assunzione più comuni prevedono:
 
 1.  **Fase di Carico (opzionale):** Per saturare rapidamente le scorte muscolari, si possono assumere circa 20 grammi al giorno (suddivisi in 4 dosi da 5g) per 5-7 giorni.
-2.  **Fase di Mantenimento:** Dopo la fase di carico (o direttamente, senza carico), la dose raccomandata è generalmente di 3-5 grammi al giorno.
+2.  **Fase di Mantenimento:** Dopo la fase di carico (o direttamente, senza carico), la dose usata di solito è di 3-5 grammi al giorno. In Europa le indicazioni sulla salute autorizzate per la creatina si riferiscono a 3 grammi al giorno.
 
 Il momento dell'assunzione non è cruciale come la costanza quotidiana. Può essere assunta prima o dopo l'allenamento, o in qualsiasi momento della giornata. L'importante è assumerla regolarmente. L'assunzione con carboidrati o proteine può migliorare l'assorbimento.
 
